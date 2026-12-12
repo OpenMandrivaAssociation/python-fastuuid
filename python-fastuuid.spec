@@ -15,7 +15,6 @@ BuildRequires:	pkgconfig(python)
 BuildRequires:	python%{pyver}dist(pip)
 BuildRequires:	python%{pyver}dist(maturin)
 BuildRequires:	cargo
-BuildRequires:	clang
 %undefine _debugsource_packages
 
 %description
